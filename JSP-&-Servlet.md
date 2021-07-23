@@ -8,3 +8,12 @@ contentTypeは出力ページの文字コードを決めるための属性。
 pageEncoding属性は、JSPファイルを記述した文字コードを表す
 
 
+# リクエスト情報
+## 日本語を扱う
+デフォルトのリクエスト情報の文字コードはISO-8859-1（Latin-1）という欧米系の文字コードで処理しようとするため、文字化けを起こす。
+そのため、request.setCharacterEncodingメソッドで文字コードを指定する必要がある。
+`
+request.setCharacterEncoding("UTF-8");  
+out.println("こんにちは、" + request.getParameter("name") + "さん！");  
+`
+
