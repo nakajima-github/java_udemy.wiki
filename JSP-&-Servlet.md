@@ -18,7 +18,7 @@ out.println("こんにちは、" + request.getParameter("name") + "さん！");
 ```
 
 ## クエリ情報の日本語が文字化けする場合
-%CATALINA_HOME%/conf/server.xmlの**useBodyEncodingForURI="true"**部分を追記する
+%CATALINA_HOME%/conf/server.xmlのuseBodyEncodingForURI="true"部分を追記する
 ```
 <Connector port="8080" protocol="HTTP/1.1"
   connectionTimeout="20000"
