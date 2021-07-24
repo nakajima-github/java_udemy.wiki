@@ -24,3 +24,6 @@ out.println("こんにちは、" + request.getParameter("name") + "さん！");
   connectionTimeout="20000"
   redirectPort="8443" useBodyEncodingForURI="true" />
 ```
+
+## ヘッダ情報
+### リクエストパス関連情報
