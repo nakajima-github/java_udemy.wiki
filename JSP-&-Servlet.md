@@ -25,8 +25,12 @@ out.println("こんにちは、" + request.getParameter("name") + "さん！");
   redirectPort="8443" useBodyEncodingForURI="true" />
 ```
 
+***
+
 ## ヘッダ情報
 ### リクエストパス関連情報
+
+***
 
 # JSTL(Jsp Standard Tag Library)
 カスタムタグ：
@@ -50,3 +54,16 @@ JSTL1.2のタグライブラリ
 |Xml|XML文書の解析からノードの抽出、XSLT変換をサポート
 |Functions|文字列加工や配列のサイズ取得などの関数機能を提供|
 
+## JSTLのインストール
+- javax.servlet.jsp.jstl-***.jar
+- javax.servlet.jsp.jstl-api-***.jar
+上記2つのjarを%CATALINA_HOME%/webapps/***/WEB-INF/lib　にコピーする。Tomcatを再起動するとJSTLが有効になる。
+
+### taglibディエクティブ
+```
+<%@ taglib prefix="カスタムタグの接頭辞" uri="タグライブラリ識別のURI %>
+```
+uri属性：
+  タグライブラリを識別するためのキーとなる情報（URI）を指定する。此の値はタグライブラリごとに決まっていて、勝手に変更することはできない
+prefix属性：
+  カスタムタグを使用する際の接頭辞（プレフィックス）を指定する。この値は利用者が自由に変更して構わないが、JSTLの場合はライブラリごとに慣例的に決まっているプレフィックスがある。ソースの可読性を考慮し、決まっているプレフィックスを使用すべき
