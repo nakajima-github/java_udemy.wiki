@@ -32,3 +32,25 @@
   Nextボタンを押下
 17.  Instration Complete  
   Finishボタンを押下
+
+# スキーマ作成
+1.  MySQL WorkBenchを起動
+2.  NavigatorビューのSchemaタブを選択
+3.  Schemasビューを右クリックし、Create Schemaを選択
+4.  Name欄に[studyeasy_db]を入力し、Applyボタンを押下
+5.  Apply SQL Script to Database画面でApplyボタンを押下
+6.  Finishボタンを押下
+7.  作成したスキーマが一覧に表示される
+
+# テーブル作成
+1.  MySQL WorkBenchを起動
+2.  上記作成したスキーマの三角マークを選択すると、[Tables][Views][Stored Procedures][Functions]が表示される
+3.  Tablesを右クリックし、[Create Table]を選択
+4.  new_tableタブで以下を入力
+   -  Table Nameに[users]を入力  
+   -  users_id INT, PK, NN  
+   -  username VARCHAR(45) NN  
+   -  email NN  
+   -  Applyボタンを押下  
+5.  Applyボタンを押下
+ 
