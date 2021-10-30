@@ -54,3 +54,19 @@
    -  Applyボタンを押下  
 5.  Applyボタンを押下
  
+
+***
+# Mac版インストール
+## HomeBrewのインストール
+1. XCodeのインストール
+  1. ターミナルを起動
+  2. コマンド実行
+  `xcode-select --install`
+2. HomeBrewのインストール
+## MySQLのインストール
+1. HomeBrewの最新化
+2. MySQLのインストール
+ 
+
+
+***
