@@ -85,6 +85,25 @@
 5. ユーザの確認（管理者ユーザでMySQLにログインした状態で実施）  
 `select Host, User from mysql.user;`
 
-
-
+## データベース（スキーマ）の作成
+1. データベース（スキーマ）の作成（管理者ユーザーで実行）
+`create database [データベース名] default character set utf8;`  
+`create database test_db default character set utf8;`
+2. データベース（スキーマ）の確認（管理者ユーザで実行）
+`show databases;`
+3. ユーザへアクセス権の付与（管理者ユーザで実行）
+`grant all privileges on [データベース名].* to [ユーザ名]@localhost;`  
+`grant all privileges on test_db.* to test_user@localhost;`
+4. ユーザのアクセス権の確認（管理者ユーザで実行）
+`show grants for [ユーザ名]@localhost;`  
+`show grants for test_user@localhost;`
+5. 認証プラグインの変更（管理者ユーザで実行）  
+認証プラグイン：ログインするときの認証方式
+MySQL8.0からデフォルトの認証方式が「cashing_sha2_password」に変更されたが、MySQLに接続する多くのツールがサポートしていないので、以前のデフォルトだったmysql_native_passwordに設定を戻す 
+`alter user [ユーザ名]@localhost identified with mysql_native_password by '[パスワード]'; `  
+`alter user test_user@localhost identified with mysql_native_password by 'test_pass';`
+6. 認証プラグインの確認（管理者ユーザで実行）
+`select User, Plugin from mysql.user;`
+7. MySQLからログアウト
+`quit;`
 ***
