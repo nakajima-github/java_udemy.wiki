@@ -73,15 +73,15 @@
  `brew install mysql`
 
 ## mysqlの設定
-1. MySQLのインストールを確認
+1. MySQLのインストールを確認  
 `mysql --version`
-2. MySQLの起動
+2. MySQLの起動  
 `mysql.server start`
-3. MySQLの管理者ユーザーでログイン
+3. MySQLの管理者ユーザーでログイン  
 `mysql -u root`
-4. ユーザーの作成（管理者ユーザーでMySQLにログインした状態で実施）
+4. ユーザーの作成（管理者ユーザーでMySQLにログインした状態で実施）  
 `create user [新ユーザー名@localhost identified by '[パスワード]';`
-5. ユーザの確認（管理者ユーザでMySQLにログインした状態で実施）
+5. ユーザの確認（管理者ユーザでMySQLにログインした状態で実施）  
 `select Host, User from mysql.user;`
 
 
