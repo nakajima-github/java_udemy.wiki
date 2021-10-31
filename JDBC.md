@@ -12,3 +12,15 @@
 > 1. RDBMSとの接続の解除
 
 # JDBCの環境設定
+# JDBCの環境設定
+1. JDBCドライバの入手  
+  * windowsの場合、https://downloads.mysql.com/archives/c-j/に接続
+    Macの場合、https://dev.mysql.com/downloads/connector/j/に接続
+  * Operating Systemで[Platform Idependent]を選択
+  * ZIP Archiveをダウンロード
+  * 解凍したファイルをMySQLディレクトリにコピー
+2. JDBCドライバのパス確認し、コピー
+3. eclipse上でJDBCドライバのパスをビルドパスとして設定
+  CLASSPATHとビルドパスの違い
+  CLASSPATH：JVMがJavaのファイルを認識するためのパス（指定されたパス配下にJavaファイルがあることを認識し、ロードすることができる）
+  ビルドパス：eclipseがプロジェクトの情報をメモリに配置して、実行可能な状況を作ることをビルドといい、ビルドをするために必要なパス情報。ビルドパスの中にクラスパスが入っている
