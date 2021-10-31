@@ -187,3 +187,15 @@ public class Sample4_01_1 {
 	}
 }`
 
+# データベース接続の概要
+Javaアプリケーションからデータベース（RDBMS）に接続する場合、java.sql.DriverManagerクラス（JDBCドライバマネジャー：JDBCドライバを扱うために必要な機能を持ったモジュール）を使用し、以下の手順で実行する
+1. JDBCドライバのロード
+  Class.forNameメソッドを使ってドライバをロードする
+2. 接続の確率
+  DriverManagerクラスのgetConnectionメソッドを使用してデータベースとの接続に必要なConnectionオブジェクトを取得する
+3. SQL文の送信
+  Statement系オブジェクトのExecuteQueryメソッドやexecuteUpdateメソッドでSQL文を実行するようRDBMSに依頼する
+4.抽出結果の取得
+  ResultSetオブジェクトでSQL文の実行結果が帰ってくるので読み取って処理する
+5. 接続の解除
+  データベースへのアクセスが終了したら明示的に接続を解除する。Connectionオブジェクト、Statement系オブジェクト、ResultSetオブジェクトのそれぞれでcloseメソッドを起動することで接続を解除できる
