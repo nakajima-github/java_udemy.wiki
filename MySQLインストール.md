@@ -1,4 +1,4 @@
-# Windows版インストール
+# Windows版
 1.  MySQL Community Serverをダウンロード
 2.  Choosing a Setup Type  
   Developer Defaultを選択
@@ -57,7 +57,7 @@
  
 
 ***
-# Mac版インストール
+# Mac版
 ## HomeBrewのインストール
 1. XCodeのインストール
   1. ターミナルを起動
