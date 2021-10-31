@@ -24,18 +24,24 @@
 12.  Product Configuration  
   Nextボタンを押下
 13.  Connect to Server  
-  rootのパスワードを入力し、接続テストを実施
+  rootのパスワードを入力し、接続テストを実施  
   問題なければNextボタンを押下
 14.  Apply Configuration  
   Finishボタンを押下
 15.  Product Configuration  
   Nextボタンを押下
 16.  Instration Complete  
-  StartMySQL Workbench after setupとStart MySQLShell after setupのチェックを外す（別のツールを使うため）
+  StartMySQL Workbench after setupとStart MySQLShell after setupのチェックを外す（別のツールを使うため）  
   Finishボタンを押下
 17.  システム環境変数PathにMySQLのインストールされているbinディレクトリを設定
-18.  コマンドプロンプトでPathがとおっていることを確認
+18.  コマンドプロンプトでPathがとおっていることを確認  
   `mysql --version`
+
+## MySQLの設定
+1. MySQLへログイン  
+  `mysql -u [ユーザ名] -p`  
+  `[パスワード]`  
+
 
 # スキーマ作成
 1.  MySQL WorkBenchを起動
