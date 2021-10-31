@@ -33,6 +33,9 @@
 16.  Instration Complete  
   StartMySQL Workbench after setupとStart MySQLShell after setupのチェックを外す（別のツールを使うため）
   Finishボタンを押下
+17.  システム環境変数PathにMySQLのインストールされているbinディレクトリを設定
+18.  コマンドプロンプトでPathがとおっていることを確認
+  `mysql --version`
 
 # スキーマ作成
 1.  MySQL WorkBenchを起動
