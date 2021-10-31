@@ -199,3 +199,4 @@ Javaアプリケーションからデータベース（RDBMS）に接続する�
   ResultSetオブジェクトでSQL文の実行結果が帰ってくるので読み取って処理する
 5. 接続の解除
   データベースへのアクセスが終了したら明示的に接続を解除する。Connectionオブジェクト、Statement系オブジェクト、ResultSetオブジェクトのそれぞれでcloseメソッドを起動することで接続を解除できる
+[イメージ](https://github.com/nakajima-github/java_udemy/issues/5#issue-1040415106)
