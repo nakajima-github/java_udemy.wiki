@@ -41,6 +41,20 @@
 1. MySQLへログイン  
   `mysql -u [ユーザ名] -p`  
   `[パスワード]`  
+2. ユーザの作成（管理者ユーザで実行）  
+  `create user [ユーザ名]@localhost identified by '[パスワード]';`  
+  `create user test_user@localhost identified by 'test_pass';`
+3.  ユーザの確認（管理者ユーザで実行）  
+  `select Host, User from mysql.user;`  
+4.  データベース（スキーマ）の作成（管理者ユーザで実行）
+  `create database [データベース名] default character set utf8;`  
+  `create database test_db default character set utf8;`  
+5.  データベース（スキーマ）の確認（管理者ユーザで実行）
+  `show databases;`
+6.  ユーザーへのアクセス権限の付与（管理者ユーザで実行）
+  `grant all privileges on [データベース名].* to [ユーザ名]@localhost;`  
+  `grant all privileges on test_db.* to test_user@localhost;`
+7.  
 
 
 # スキーマ作成
