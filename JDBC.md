@@ -198,5 +198,14 @@ Javaアプリケーションからデータベース（RDBMS）に接続する�
 4.抽出結果の取得
   ResultSetオブジェクトでSQL文の実行結果が帰ってくるので読み取って処理する
 5. 接続の解除
-  データベースへのアクセスが終了したら明示的に接続を解除する。Connectionオブジェクト、Statement系オブジェクト、ResultSetオブジェクトのそれぞれでcloseメソッドを起動することで接続を解除できる
+  データベースへのアクセスが終了したら明示的に接続を解除する。Connectionオブジェクト、Statement系オブジェクト、ResultSetオブジェクトのそれぞれでcloseメソッドを起動することで接続を解除できる  
+
 [イメージ](https://github.com/nakajima-github/java_udemy/issues/5#issue-1040415106)
+
+# 接続の確立
+1. JDBCドライバのロード
+* JDBCドライバの相対パス
+  バージョンによって変わる可能性がある（MySQL5系は[com.mysql.jdbc.Driver]）  
+  `String driverName = "com.mysql.cj.jdbc.Driver";
+
+2. 接続の確立
