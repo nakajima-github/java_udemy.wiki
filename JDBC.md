@@ -50,6 +50,7 @@ INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(5, 'CHAMP',
 4. ダウンロードしたconnector-jのJARファイルを選択し、[適用して閉じる]ボタンを押下
 
 ## ソースコード作成
+
 `package j4_01;
 
 import java.sql.Connection;
@@ -185,3 +186,4 @@ public class Sample4_01_1 {
 		}
 	}
 }`
+
