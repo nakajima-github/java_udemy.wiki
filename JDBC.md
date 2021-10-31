@@ -223,7 +223,8 @@ try {
 
 2. 接続の確立  
 
-`// Connection(DB接続情報)格納用変数  
+`  
+// Connection(DB接続情報)格納用変数  
 Connection con = null;
  
 // 接続先のデータベース
@@ -234,4 +235,4 @@ String userId = "test_user";
 String userPass = "tet_pass";
 //接続の確立
 con = DriverManager.getConnection(jdbcUrl, userId, userPass);
-`
+`  
