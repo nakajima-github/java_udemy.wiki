@@ -66,29 +66,25 @@
 10.  MySQLからログアウト  
   `quit`
 
-
-
-# スキーマ作成
-1.  MySQL WorkBenchを起動
-2.  NavigatorビューのSchemaタブを選択
-3.  Schemasビューを右クリックし、Create Schemaを選択
-4.  Name欄に[studyeasy_db]を入力し、Applyボタンを押下
-5.  Apply SQL Script to Database画面でApplyボタンを押下
-6.  Finishボタンを押下
-7.  作成したスキーマが一覧に表示される
-
-# テーブル作成
-1.  MySQL WorkBenchを起動
-2.  上記作成したスキーマの三角マークを選択すると、[Tables][Views][Stored Procedures][Functions]が表示される
-3.  Tablesを右クリックし、[Create Table]を選択
-4.  new_tableタブで以下を入力
-   -  Table Nameに[users]を入力  
-   -  users_id INT, PK, NN  
-   -  username VARCHAR(45) NN  
-   -  email NN  
-   -  Applyボタンを押下  
-5.  Applyボタンを押下
- 
+## SQLクライアントツール（A5M2＝A5SQL Mark2）のインストール
+1.  A5M2をダウンロード
+2.  zipファイルを適当なディレクトリに解凍
+3.  解凍したフォルダの中のA5M2.exeを起動
+4.  設定を設定ファイルに保存を選択
+5.  設定ファイルのパスワードを設定（今回は設定しない）
+6.  データベースの追加と削除  
+  [追加]ボタンを押下
+7.  追加するデータベースの接続タイプを選択  
+  [MySQL/MariaDB（直接接続）]を選択
+8.  データベースの内容を登録ダイアログ  
+  ユーザー：test_user  
+  パスワード：test_pass  
+  データベース：test_db  
+  キャラクタセット：utf8mb4  
+  他はデフォルトのママ  
+  [テスト接続]ボタンを押下しチェック。[OK]ボタンを押下
+9.  識別するデータベース別名を入力ダイアログ  
+  [OK]ボタンを押下し、元の画面で[閉じる]ボタンを押下
 
 ***
 # Mac版
