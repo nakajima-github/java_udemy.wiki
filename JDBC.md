@@ -205,7 +205,36 @@ Javaアプリケーションからデータベース（RDBMS）に接続する�
 # 接続の確立
 1. JDBCドライバのロード
 * JDBCドライバの相対パス
-  バージョンによって変わる可能性がある（MySQL5系は[com.mysql.jdbc.Driver]）  
-  `String driverName = "com.mysql.cj.jdbc.Driver";
+バージョンによって変わる可能性がある（MySQL5系は[com.mysql.jdbc.Driver]）  
+`String driverName = "com.mysql.cj.jdbc.Driver";`
+* JDBCドライバのロード  
+`
+try {
+  Class.forName(driverName);
+} catch (ClassNotFoundException e) {
+  e.printStackTrace();
+}
+`  
+## Class.forNameメソッド
+* Javaのバイトコードファイル（拡張子がclass）をロードするためのメソッド
+* ロードとはファイルを読み込み、その情報をもとにclassオブジェクトを生成し、メモリ上に配置すること
+* 引数としてクラスを表す文字列（パッケージ.クラス名）を指定する必要がある
+* 使用の際はClassNotFoundExceptionでtry～catchする必要がある
 
 2. 接続の確立
+`
+// Connection(DB接続情報)格納用変数  
+Connection con = null;
+ 
+// 接続先のデータベース
+String jdbcUrl = "jdbc:mysql://localhost/test_db?characterEncoding=UTF-8&useSSL=false";
+// 接続するユーザー名
+String userId = "test_user";
+// 接続するパスワード
+String userPass = "tet_pass";
+//接続の確立
+con = DriverManager.getConnection(jdbcUrl, userId, userPass);
+`
+
+
+Connection con = null
