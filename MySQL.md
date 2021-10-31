@@ -1,36 +1,37 @@
-# インストール
+# Windows版インストール
 1.  MySQL Community Serverをダウンロード
 2.  Choosing a Setup Type  
   Developer Defaultを選択
-3.  Download  
-  すべて選択されている状態でExecuteを押下
-4.  Installation  
-  Executeボタンを押下  
-5.  Product Configuration  
-  Executeボタンを押下
-6.  Type and Networking  
+3.  Installation  
+  変更せずにExecuteボタンを押下  
+  全てにチェックが入ったらNextボタンを押下
+4.  Product Configuration  
+  Nextボタンを押下
+5.  Type and Networking  
   デフォルトのままNextボタンを押下  
-7.  Authentication Method  
+6.  Authentication Method  
    Using Strong Password・・・を選択してNextボタンを押下
-8.  Account and Rolesでパスワードを入力  
-  *YS****212!
-9.  Windows Service  
+7.  Accountsand Roles
+   Rootのパスワードを入力（ここでは仮にrootとする）し、Nextボタンを押下
+8.  Windows Service  
   デフォルトのままNextボタンを押下
-10.  Apply Configuration  
-  Executeボタンを押下
-11.  Product Configuration  
+9.  Apply Configuration  
+  Finishボタンを押下
+10.  Product Configuration  
   Nextボタンを押下
-12.  MySQL Router Configuration  
+11.  MySQL Router Configuration  
+  デフォルトのママFinishボタンを押下
+12.  Product Configuration  
   Nextボタンを押下
-13.  Product Configuration  
-  Nextボタンを押下
-14.  Connect to Server  
+13.  Connect to Server  
   rootのパスワードを入力し、接続テストを実施
-15.  Apply Configuration  
-  Executeボタンを押下
-16.  Product Configuration  
+  問題なければNextボタンを押下
+14.  Apply Configuration  
+  Finishボタンを押下
+15.  Product Configuration  
   Nextボタンを押下
-17.  Instration Complete  
+16.  Instration Complete  
+  StartMySQL Workbench after setupとStart MySQLShell after setupのチェックを外す（別のツールを使うため）
   Finishボタンを押下
 
 # スキーマ作成
