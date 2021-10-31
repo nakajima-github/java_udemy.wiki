@@ -12,7 +12,6 @@
 > 1. RDBMSとの接続の解除
 
 # JDBCの環境設定
-# JDBCの環境設定
 1. JDBCドライバの入手  
   * windowsの場合、https://downloads.mysql.com/archives/c-j/に接続
     Macの場合、https://dev.mysql.com/downloads/connector/j/に接続
@@ -26,3 +25,20 @@ CLASSPATH：
 JVMがJavaのファイルを認識するためのパス（指定されたパス配下にJavaファイルがあることを認識し、ロードすることができる）  
 ビルドパス：  
 eclipseがプロジェクトの情報をメモリに配置して、実行可能な状況を作ることをビルドといい、ビルドをするために必要なパス情報。ビルドパスの中にクラスパスが入っている
+
+# 環境構築
+## MySQLにテーブルを作成
+`CREATE TABLE UZUZ_MEMBER (
+ID     INT         NOT NULL PRIMARY KEY COMMENT 'ID',  
+NAME   VARCHAR(30) NOT NULL             COMMENT '名前',  
+GENDER CHAR(1)     NOT NULL             COMMENT '性別',  
+AGE    INT         NOT NULL             COMMENT '年齢',  
+COURSE VARCHAR(30) NOT NULL             COMMENT 'コース'  
+);
+
+INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(1, 'MOCO', 'F', 4, 'PG');  
+INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(2, 'CHOCO', 'M', 7, 'INFRA');  
+INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(3, 'TARO', 'M', 5, 'PG');  
+INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(4, 'RINRIN', 'F', 3, 'PG');  
+INSERT INTO TEST_DB.UZUZ_MEMBER(ID, NAME, GENDER, AGE, COURSE)VALUES(5, 'CHAMP', 'M', 5, 'MARKET');  
+`
