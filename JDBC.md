@@ -222,8 +222,8 @@ try {
 * 使用の際はClassNotFoundExceptionでtry～catchする必要がある
 
 ## 2. 接続の確立
-`
-// Connection(DB接続情報)格納用変数
+
+`// Connection(DB接続情報)格納用変数
 Connection con = null;
 // 接続先のデータベース
 String jdbcUrl = "jdbc:mysql://localhost/test_db?characterEncoding=UTF-8&useSSL=false";
@@ -232,8 +232,7 @@ String userId = "test_user";
 // 接続するパスワード
 String userPass = "tet_pass";
 //接続の確立
-con = DriverManager.getConnection(jdbcUrl, userId, userPass);
-`
+con = DriverManager.getConnection(jdbcUrl, userId, userPass);`
 
 ### DriverManagerクラス
 * JDBCドライバマネジャーのクラス。JDBCドライバにアクセスしてRDBMSを操作するための様々な機能が提供されている
@@ -242,3 +241,7 @@ con = DriverManager.getConnection(jdbcUrl, userId, userPass);
 * characterEncoding=UTF-8：通信における文字コード
 * useSSL=false：暗号化通信するかどうか
 
+## 3. SQL文の送信
+### Statement系オブジェクト
+* RDBMSにSQL分を送信する機能を有するオブジェクト（※用途によって複数用意されている）
+* SQLを送信する際はまず送信したいSQLをセットし、次に送信するためのメソッドを実行する。このメソッドはSELECT分を送信する場合に用いられるExecuteQuery、それ以外に用いるexecuteUpdateの２種類用意されている
