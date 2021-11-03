@@ -257,3 +257,5 @@ con = DriverManager.getConnection(jdbcUrl, userId, userPass);`
 * データベース関連の変更の影響をDAOに限定できる、データベース関連の処理を複数のプログラムから使い回すことができるなどのメリットがある
 * ある一連のプログラムにおいて、他のプログラムから使い回されることのないプログラム固有の処理のことをビジネスロジックという
 * DAOはテーブル単位で定義することが一般的
+
+[イメージ](https://github.com/nakajima-github/java_udemy/issues/6#issue-1043250188)
