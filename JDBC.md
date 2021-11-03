@@ -245,3 +245,8 @@ con = DriverManager.getConnection(jdbcUrl, userId, userPass);`
 ### Statement系オブジェクト
 * RDBMSにSQL分を送信する機能を有するオブジェクト（※用途によって複数用意されている）
 * SQLを送信する際はまず送信したいSQLをセットし、次に送信するためのメソッドを実行する。このメソッドはSELECT分を送信する場合に用いられるExecuteQuery、それ以外に用いるexecuteUpdateの２種類用意されている
+
+## 4. 抽出結果の取得
+### ResultSetオブジェクト
+* Statement系クラスが持つexecuteQueryメソッドの戻り値として受け取ることのできるオブジェクト。送信したSELECT文の抽出結果のデータが格納される
+
