@@ -259,3 +259,12 @@ con = DriverManager.getConnection(jdbcUrl, userId, userPass);`
 * DAOはテーブル単位で定義することが一般的
 
 [イメージ](https://github.com/nakajima-github/java_udemy/issues/6#issue-1043250188)
+
+#### 複数テーブルにアクセスする場合のDAOの作成パターン
+1. メインテーブルのDAOを作成
+1. ビジネスロジック専用のDAOを作成
+
+[イメージ](https://github.com/nakajima-github/java_udemy/issues/7#issue-1043256950)  
+どちらで作成するかはプロジェクトによる
+
+## DAOパターン
