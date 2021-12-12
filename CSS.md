@@ -42,9 +42,9 @@ inline要素のように振る舞うが、width,height,margin,paddingも指定�
 em, rem, vh, vw, % など
 ### 絶対単位
 px, pt, cm, in, mm
-### percentage
+### 85. percentage
 ときには親要素からの相対値。時には対象要素自身からの相対値。
 - ```width: 50%;``` - 親要素の半分のwidth
 - ```line-height: 50%;``` - 対象要素自身のfont-sizeの半分のline-height
-### em（読み方：エム）
+### 86. em（読み方：エム）
 font-sizeであれば、1emは親要素のfont-sizeと同値となる。2emであれば、親要素の2倍の値となる。widthなど他のプロパティの場合、1emは対象要素自身のfont-sizeと同値となる。
