@@ -48,3 +48,6 @@ px, pt, cm, in, mm
 - ```line-height: 50%;``` - 対象要素自身のfont-sizeの半分のline-height
 ### 86. em（読み方：エム）
 font-sizeであれば、1emは親要素のfont-sizeと同値となる。2emであれば、親要素の2倍の値となる。widthなど他のプロパティの場合、1emは対象要素自身のfont-sizeと同値となる。
+### 87. rem（読み方：レム）
+ルート要素のfont-sizeを基準とした相対値。扱いやすいことが多い。  
+ルート要素のfont-sizeが20pxであれば、1remは必ず20pxとなり、2remは必ず40pxとなる。
