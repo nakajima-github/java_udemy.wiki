@@ -27,4 +27,4 @@ margin: 5px 1px 0 2px;
 コンテンツの流れを分断しない
 #### ブロックレベル要素
 コンテンツの流れを分断して幅を専有する
-![インライン要素とブロックレベル要素](https://github.com/nakajima-github/java_udemy/issues/9#issue-1077719342)
+<img src=https://github.com/nakajima-github/java_udemy/issues/9#issue-1077719342">
