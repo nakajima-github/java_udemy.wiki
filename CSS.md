@@ -27,4 +27,18 @@ margin: 5px 1px 0 2px;
 コンテンツの流れを分断しない
 #### ブロックレベル要素
 コンテンツの流れを分断して幅を専有する
-<img src=https://github.com/nakajima-github/java_udemy/issues/9#issue-1077719342">
+<img src="https://user-images.githubusercontent.com/37261945/145701085-5aa78a85-bc94-425b-94f8-8a8980b31466.png">
+### INLINE
+widthとheightはしていできない。marginとpaddingは水平方向に効くが、垂直方向には効かない
+### BLOCK
+要素の前後で改行を生成する。width,height,margin,paddingを指定できる
+### INLINE-BLOCK
+inline要素のように振る舞うが、width,height,margin,paddingも指定できる
+### NONE
+要素を非表示にできる
+
+## 84. CSSの単位
+### 相対単位
+em, rem, vh, vw, % など
+### 絶対単位
+px, pt, cm, in, mm
